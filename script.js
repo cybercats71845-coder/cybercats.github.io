@@ -71,7 +71,7 @@ function drawChart(weight, rain, traffic, fare) {
       datasets: [{
         data: [
           50,
-          weight*2,
+          weight,
           rain?20:0,
           traffic=="high"?30:traffic=="medium"?15:0,
           fare
@@ -81,4 +81,5 @@ function drawChart(weight, rain, traffic, fare) {
     },
     options: { plugins: { legend: { display: false } } }
   });
+
 }
